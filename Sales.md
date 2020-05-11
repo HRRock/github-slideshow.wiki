@@ -1,4 +1,4 @@
-* HUBSPOT CRM AND LEAD ROTATION	
+* [HUBSPOT CRM AND LEAD ROTATION](https://github.com/HRRock/github-slideshow/wiki/HUBSPOT-CRM-AND-LEAD-ROTATION/_edit)
 * ROCK SALES PROCESS GUIDES	
 * Guide to Rapport Building	
 * DBA Guide	
