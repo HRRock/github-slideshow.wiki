@@ -1,4 +1,4 @@
-**1. __Learn:_ we proactively learn technical and personal skills**
+**1. _Learn:_ we proactively learn technical and personal skills**
 
 I feel obliged to say that we are privileged to read a text like this. After all, to do this, it is likely that you used a modern notebook or a high-end smartphone connected to the internet.
 
