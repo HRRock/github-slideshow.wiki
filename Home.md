@@ -1,8 +1,8 @@
-Welcome to Rock center! 
+Welcome to Rocker center! 
 
 You probably know this, but I'm saying it again: Rock changes a lot. Fast! All the time! That's what growing things do. They change. So, we feel that the content we create about ourselves should do the same.
 
-That's why we built RockCenter 
+That's why we built Rocker Center 
 
 Here almost every page is fully editable. And you, fellow Rocker, are already an accredited editor. Feel free to add information, correct mistakes, and make our knowledge base grow and evolve with us. Don't worry too much. Every page is fully editable, and all changes can be reviewed, questioned, undone, and re-done whenever needed. Just do your best!
 
