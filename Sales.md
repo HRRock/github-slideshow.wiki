@@ -6,7 +6,7 @@
 * [4)Champs Letters Samples](https://github.com/HRRock/github-slideshow/wiki/Champs-Letters-Samples)
 * [5)Contract Confirmation ](https://github.com/HRRock/github-slideshow/wiki/Contract-Confirmation)		
 * [OPENING A NEW CUSTOMER](https://github.com/HRRock/github-slideshow/wiki/OPENING-A-NEW-CUSTOMER)	
-* CONSULTING AND SERVICES	
+* [CONSULTING AND SERVICES](https://github.com/HRRock/github-slideshow/wiki/CONSULTING-AND-SERVICES)	
 * SALES ENABLEMENT	
 * ROCK SALES RECORD BOOK	
 * ROCK EXTRAS	
