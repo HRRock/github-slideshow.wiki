@@ -3,7 +3,7 @@
 * [1)Guide to Rapport Building](https://github.com/HRRock/github-slideshow/wiki/Guide-to-Rapport-Building)
 * [2)DBA Guide](https://github.com/HRRock/github-slideshow/wiki/DBA-Guide)
 * [3)DBA Samples](https://github.com/HRRock/github-slideshow/wiki/DBA-Ssamples)
-* 4)Champs Letter Samples
+* [4)Champs Letters Samples](https://github.com/HRRock/github-slideshow/wiki/Champs-Letters-Samples)
 * 5)Contract Confirmation		
 * OPENING A NEW CUSTOMER	
 * CONSULTING AND SERVICES	
