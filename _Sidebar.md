@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/juarges/github-slideshow/wiki/Introduction)
-* Company
+* [Company](https://github.com/juarges/github-slideshow/wiki/Company)
 * Administrative
 * Customer Service
 * Engineering
