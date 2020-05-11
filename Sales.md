@@ -7,7 +7,7 @@
 * [5)Contract Confirmation ](https://github.com/HRRock/github-slideshow/wiki/Contract-Confirmation)		
 * [OPENING A NEW CUSTOMER](https://github.com/HRRock/github-slideshow/wiki/OPENING-A-NEW-CUSTOMER)	
 * [CONSULTING AND SERVICES](https://github.com/HRRock/github-slideshow/wiki/CONSULTING-AND-SERVICES)	
-* SALES ENABLEMENT	
+* [SALES ENABLEMENT](https://github.com/HRRock/github-slideshow/wiki/SALES-ENABLEMENT)	
 * ROCK SALES RECORD BOOK	
 * ROCK EXTRAS	
 * SALES BEST PRACTICES	
