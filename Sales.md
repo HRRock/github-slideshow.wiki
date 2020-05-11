@@ -6,12 +6,7 @@
 * *(3)DBA Samples
 * *(4)Champs Letter Samples
 * *(5)Contract Confirmation		
-
-* Guide to Rapport Building	
-* DBA Guide	
-* DBA Samples	
-* Champs Letter Samples	
-* Contract Confirmation	
+	
 * OPENING A NEW CUSTOMER	
 * CONSULTING AND SERVICES	
 * SALES ENABLEMENT	
