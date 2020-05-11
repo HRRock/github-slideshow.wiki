@@ -1,4 +1,4 @@
-*** CRM-Lead Management (Gui) - Jan 2016**
+* ** CRM-Lead Management (Gui) - Jan 2016**
 https://docs.google.com/document/d/1LyCAC0BZ0naW-itqZitx1JVRAMrB7tl7wAiYEhWSWvo/edit?ts=569d08a9
 
 * **Lead Routing (Jaber) - Jan 2016**
