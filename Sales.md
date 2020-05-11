@@ -1,11 +1,8 @@
 * Sales
 * Commercial
 * Customer Success
-* Reseller Channels
-* Field Operations
+* Pricing 
 * Sales Operations
-* Deal Desk
-* Field Enablement
 * Sales Strategy
 * Sales Systems
 * Reporting
