@@ -12,6 +12,6 @@
 * Products
 * Rock University
 * Rock.org
-* Sales
+* [Sales](https://github.com/HRRock/github-slideshow/wiki/Sales)
 * Services
 * Support
