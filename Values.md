@@ -1,4 +1,5 @@
 **1. Learning: we proactively learn technical and personal skills**
+
 I feel obliged to say that we are privileged to read a text like this. After all, to do this, it is likely that you used a modern notebook or a high-end smartphone connected to the internet.
 
 The fact is that we are exposed to infinite learning possibilities. We are at a level to absorb knowledge and deliver great results. Just want and run.
@@ -13,6 +14,7 @@ Working on self-knowledge and experiences;
 Finding the right mentors.
 
 **2. Teaching: we teach knowledge and behavior relevant to our development**
+
 I understand that it is necessary to have two weights and two measures, that is, at the same time that you learn, you teach. It is completely backward, for example, to acquire skills and keep them for yourself. The world is fluid and we live in an era of shared economy. Or do you think Uber and Airbnb are successful by chance?
 
 At Rock, education is a key part. Educating clients and other stakeholders, such as freelancers, even before they establish a partnership. The company has a student spirit, but also a teacher.
@@ -24,6 +26,7 @@ Teaching customers and customers' customers through content;
 Understanding that, as you gain powers, you have great responsibilities.
 
 **3. Solve: we solve, proposing practical solutions or applying improvements responsibly**
+
 They say that knowledge is power. I don't exactly agree with that statement. I believe that knowledge is potential power. After all, without proactivity and hands-on knowledge does not make much difference.
 
 At Rock, people who take the initiative are always valued and recognized. The company, despite having great know-how, maintains a beginner mindset. The start and construction of the company in the race, with many spreadsheets and Google, is never forgotten.
@@ -35,6 +38,7 @@ Never saying "this is not my problem";
 Doing more with less.
 
 **4. Collaborate: we collaborate with each other through feedback (positive and / or constructive)**
+
 As we help others, we are helping ourselves. I love public praise and criticism, as long as they are constructive, in particular. To attend is to understand and when we create empathy everything changes, for the better.
 
 At Rock, everyone needs to take care of the space so that the house is organized. Values ​​such as transparency and security are valued and practiced. Errors are assumed, but there is no problem with that. There is always someone to help.
@@ -46,6 +50,7 @@ Being a team and doing what should be done;
 Giving honest feedback.
 
 **5. Grow: we grow together in a healthy, scalable, collaborative and sustainable way**
+
 Who likes to walk backwards is crab. I understand that people were born to move on, overcome challenges and shine. Conflicts are inevitable and often hard, but we always come out of adversity stronger and with several lessons.
 
 At Rock, growth is something that is in the company's DNA. She has helped more than 1000 clients, has a base of thousands of freelancers and receives an amazing number of visits on her blogs, like this one from the Community.
@@ -56,6 +61,7 @@ Making decisions based on data;
 Getting to know each other and comparing yourself with yourself.
 
 **6. Trust: we trust Rock, colleagues, partners and others involved in our purpose**
+
 I assume that the first bet should be on trust. We always feel good about this type of attitude and we also pass security to the person we trust. After all, trust is believing in the other's potential.
 
 At Rock, trust is present in all actions. Each victory is valued and celebrated, from small to large. In addition, the company is fully aware that it will never build things on its own, so it trusts its thousands of partners.
@@ -66,6 +72,7 @@ Delegating tasks and decentralizing powers;
 Committing to your success and that of all partners.
 
 **7. Import: we care about our customers, colleagues, and spaces**
+
 Have a saying I remember saying to ourselves we can go faster, but together we much further. Although we have our particularities, the world is plural and we must, yes, be concerned with others.
 
 In Rock, caring for customers and other partners is also something that is in their DNA. This is in line with its mission to deliver quality content and that help build great results.
@@ -76,6 +83,7 @@ Understanding to serve with excellence;
 Sharing content and knowledge.
 
 **8. Respect: we respect the other in all situations - personal and professional**
+
 The word respect speaks for itself. I do not quite understand this world of haters on social networks, which deliver free hatred. always remember a phrase of Chico Xavier says no one hurts the other without first hurt himself. Respect must be practiced from the inside out. First for yourself and then for people and the world.
 
 At Rock, respect is closely linked to the company's philosophy. It is an essential “metric” for carrying out activities, achieving goals, and hitting goals.
