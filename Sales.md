@@ -1,6 +1,6 @@
 * [HUBSPOT CRM AND LEAD ROTATION](https://github.com/HRRock/github-slideshow/wiki/HUBSPOT-CRM-AND-LEAD-ROTATION)
 * [ROCK SALES PROCESS GUIDES](https://github.com/HRRock/github-slideshow/wiki/ROCK-SALES-PROCESS-GUIDES)   
-* [Guide to Rapport Building](https://github.com/HRRock/github-slideshow/wiki/Guide-to-Rapport-Building)
+* [1)Guide to Rapport Building](https://github.com/HRRock/github-slideshow/wiki/Guide-to-Rapport-Building)
 * 2)DBA Guide
 * 3)DBA Samples
 * 4)Champs Letter Samples
