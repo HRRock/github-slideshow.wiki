@@ -1,4 +1,4 @@
-* [HUBSPOT -CRM AND LEAD ROTATION](https://github.com/HRRock/github-slideshow/wiki/HUBSPOT-CRM-AND-LEAD-ROTATION)
+* [HUBSPOT-CRM AND LEAD ROTATION](https://github.com/HRRock/github-slideshow/wiki/HUBSPOT-CRM-AND-LEAD-ROTATION)
 * [ROCK SALES PROCESS GUIDES](https://github.com/HRRock/github-slideshow/wiki/ROCK-SALES-PROCESS-GUIDES)   
 * [-Guide to Rapport Building](https://github.com/HRRock/github-slideshow/wiki/Guide-to-Rapport-Building)
 * [-DBA Guide](https://github.com/HRRock/github-slideshow/wiki/DBA-Guide)
