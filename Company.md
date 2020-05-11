@@ -1,4 +1,4 @@
-* History
+* [History](https://github.com/juarges/github-slideshow/wiki/History)
 * Values
 * Communication
 * Channels 
