@@ -1,5 +1,5 @@
 * [History](https://github.com/juarges/github-slideshow/wiki/History)
-* Values
+* [Values](https://github.com/HRRock/github-slideshow/wiki/Values)
 * Communication
 * Channels 
 * YouTube
