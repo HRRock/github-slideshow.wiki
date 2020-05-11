@@ -1,4 +1,4 @@
-**1. Learning: we proactively learn technical and personal skills**
+**1. _Learning:_ we proactively learn technical and personal skills**
 
 I feel obliged to say that we are privileged to read a text like this. After all, to do this, it is likely that you used a modern notebook or a high-end smartphone connected to the internet.
 
@@ -13,7 +13,7 @@ Talking to customers and other partners;
 Working on self-knowledge and experiences;
 Finding the right mentors.
 
-**2. Teaching: we teach knowledge and behavior relevant to our development**
+**2. _Teaching:_ we teach knowledge and behavior relevant to our development**
 
 I understand that it is necessary to have two weights and two measures, that is, at the same time that you learn, you teach. It is completely backward, for example, to acquire skills and keep them for yourself. The world is fluid and we live in an era of shared economy. Or do you think Uber and Airbnb are successful by chance?
 
@@ -25,7 +25,7 @@ Making people's daily lives better;
 Teaching customers and customers' customers through content;
 Understanding that, as you gain powers, you have great responsibilities.
 
-**3. Solve: we solve, proposing practical solutions or applying improvements responsibly**
+**3. _Solve:_ we solve, proposing practical solutions or applying improvements responsibly**
 
 They say that knowledge is power. I don't exactly agree with that statement. I believe that knowledge is potential power. After all, without proactivity and hands-on knowledge does not make much difference.
 
@@ -37,7 +37,7 @@ Proposing, before complaining;
 Never saying "this is not my problem";
 Doing more with less.
 
-**4. Collaborate: we collaborate with each other through feedback (positive and / or constructive)**
+**4. _Collaborate:_ we collaborate with each other through feedback (positive and / or constructive)**
 
 As we help others, we are helping ourselves. I love public praise and criticism, as long as they are constructive, in particular. To attend is to understand and when we create empathy everything changes, for the better.
 
@@ -49,7 +49,7 @@ Valuing achievements and telling them to the world;
 Being a team and doing what should be done;
 Giving honest feedback.
 
-**5. Grow: we grow together in a healthy, scalable, collaborative and sustainable way**
+**5. _Grow:_ we grow together in a healthy, scalable, collaborative and sustainable way**
 
 Who likes to walk backwards is crab. I understand that people were born to move on, overcome challenges and shine. Conflicts are inevitable and often hard, but we always come out of adversity stronger and with several lessons.
 
@@ -60,7 +60,7 @@ Always wanting more;
 Making decisions based on data;
 Getting to know each other and comparing yourself with yourself.
 
-**6. Trust: we trust Rock, colleagues, partners and others involved in our purpose**
+**6. _Trust:_ we trust Rock, colleagues, partners and others involved in our purpose**
 
 I assume that the first bet should be on trust. We always feel good about this type of attitude and we also pass security to the person we trust. After all, trust is believing in the other's potential.
 
@@ -71,7 +71,7 @@ Understanding strengths, weaknesses, opportunities and threats;
 Delegating tasks and decentralizing powers;
 Committing to your success and that of all partners.
 
-**7. Import: we care about our customers, colleagues, and spaces**
+**7. _Care:_ we care about our customers, colleagues, and spaces**
 
 Have a saying I remember saying to ourselves we can go faster, but together we much further. Although we have our particularities, the world is plural and we must, yes, be concerned with others.
 
@@ -82,7 +82,7 @@ Continuously improving communication;
 Understanding to serve with excellence;
 Sharing content and knowledge.
 
-**8. Respect: we respect the other in all situations - personal and professional**
+**8. _Respect:_ we respect the other in all situations - personal and professional**
 
 The word respect speaks for itself. I do not quite understand this world of haters on social networks, which deliver free hatred. always remember a phrase of Chico Xavier says no one hurts the other without first hurt himself. Respect must be practiced from the inside out. First for yourself and then for people and the world.
 
