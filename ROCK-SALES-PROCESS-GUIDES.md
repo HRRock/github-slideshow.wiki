@@ -1,7 +1,7 @@
-* * Commission, Min Performance, Promotion Criteria, P-Club
+*** Commission, Min Performance, Promotion Criteria, P-Club**
 https://rockers.rockcontent.com/wiki/passo-a-passo-numeros-de-promocao-pres-club-e-rehab/
 
-*** Identifying Good Fit-Bad Fit (Gui) - May 2016**
+**Identifying Good Fit-Bad Fit (Gui) - May 2016**
 https://docs.google.com/a/rockcontent.com/presentation/d/1AdiR-qf2LSZIASieHEB-OpBNWzDzDCvGBPPmK1Uj-FY/edit?usp=sharing
 
 *** Critérios operacionais de qualificação de leads (Rita)**
