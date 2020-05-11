@@ -1,4 +1,4 @@
-**1. _Learning:_ we proactively learn technical and personal skills**
+**1. __Learn:_ we proactively learn technical and personal skills**
 
 I feel obliged to say that we are privileged to read a text like this. After all, to do this, it is likely that you used a modern notebook or a high-end smartphone connected to the internet.
 
@@ -13,7 +13,7 @@ Talking to customers and other partners;
 Working on self-knowledge and experiences;
 Finding the right mentors.
 
-**2. _Teaching:_ we teach knowledge and behavior relevant to our development**
+**2. _Teach:_ we teach knowledge and behavior relevant to our development**
 
 I understand that it is necessary to have two weights and two measures, that is, at the same time that you learn, you teach. It is completely backward, for example, to acquire skills and keep them for yourself. The world is fluid and we live in an era of shared economy. Or do you think Uber and Airbnb are successful by chance?
 
