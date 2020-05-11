@@ -1,7 +1,7 @@
-* **Email para enviar antes do contrato assinado - alinhamento boletos + IS**
+* **Email to send before signed contract - Invoice + IS alignment**
 https://docs.google.com/a/rockcontent.com/document/d/1kiZg8UzTq47D4dDGk5WKi0s8yvMZ2piHL5fQem9UbE4/edit?usp=sharing
 
-* **Alinhamento CS + Vendas (Neffa) - March 2016**
+* **CS + Sales Alignment (Neffa) - March 2016**
 https://docs.google.com/a/rockcontent.com/document/d/18U2Hj8QWUwj7Roz_xR3Iyji2uruQ7v3N9NnGRTstpLA/edit?usp=sharing
 
 * **Checklist: Complete Guide On How to Open A New Customer Account**
