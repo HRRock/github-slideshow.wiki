@@ -10,4 +10,4 @@
 * [SALES ENABLEMENT](https://github.com/HRRock/github-slideshow/wiki/SALES-ENABLEMENT)	
 * [ROCK SALES RECORD BOOK](https://github.com/HRRock/github-slideshow/wiki/ROCK-SALES-RECORD-BOOK)	
 * [ROCK EXTRAS](https://github.com/HRRock/github-slideshow/wiki/ROCK-EXTRAS)	
-* SALES BEST PRACTICES	
+* [SALES BEST PRACTICES](https://github.com/HRRock/github-slideshow/wiki/SALES-BEST-PRACTICES)	
