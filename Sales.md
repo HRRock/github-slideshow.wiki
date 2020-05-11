@@ -11,4 +11,4 @@
 * [ROCK SALES RECORD BOOK](https://github.com/HRRock/github-slideshow/wiki/ROCK-SALES-RECORD-BOOK)	
 * [ROCK EXTRAS](https://github.com/HRRock/github-slideshow/wiki/ROCK-EXTRAS)	
 * [SALES BEST PRACTICES](https://github.com/HRRock/github-slideshow/wiki/SALES-BEST-PRACTICES)	
-* [TRAINING ON PRICING ](https://mail.google.com/mail/u/0/?tab=rm#inbox/FMfcgxwHNMXKKGgPlsvvQrLCmZXNLqKj?projector=1&messagePartId=0.1)
+* [TRAINING ON PRICING ]
