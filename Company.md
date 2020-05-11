@@ -1,4 +1,3 @@
-* About Rock Content 
 * History
 * Values
 * Communication
