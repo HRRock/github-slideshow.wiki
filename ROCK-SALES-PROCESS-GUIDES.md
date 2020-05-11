@@ -17,7 +17,7 @@ https://docs.google.com/a/rockcontent.com/document/d/1kJm1FBJ4HKENl9VIypFz60DjeL
 https://docs.google.com/presentation/d/1C3Af0j3sz26XLuCVAgnUzAd38IIfqhdVgN_T-Wq6CO4/edit#slide=id.g13513b52a1_0_5
 
 **2)GUIDE TO RAPPORT BUILDING **
-*** Connect Call Slide Dec**k (Gui & Aspira) - Feb 2016
+* ** Connect Call Slide Dec**k (Gui & Aspira) - Feb 2016
 https://docs.google.com/a/rockcontent.com/presentation/d/1gwDngrMS3oA8pO7p9FMOoaDmC_VE6-Mjk_XiGYc_OhA/edit?usp=sharing
 
 *** Connect Call - Script**
