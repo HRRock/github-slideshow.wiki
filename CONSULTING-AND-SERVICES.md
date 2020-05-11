@@ -15,3 +15,12 @@ https://www.dropbox.com/s/vmwkbpdg02o98au/Guia%20completo%20da%20customiza%C3%A7
 
 * **Enterprise Implementation**
 https://docs.google.com/spreadsheets/d/1ZnxO1vKgXV5mY-IU1At0F2wJ44C7EG_XxGsnWYPI99g/edit#gid=0
+
+* **Sidekick (Matt) - Jan 2016**
+http://www.getsidekick.com/
+
+* **Ghostery (Matt) - Jan 2016** 
+https://www.ghostery.com/try-us/download-browser-extension/
+
+* **The Neffa Daily Tracker (Neffa) - Jan 2016**
+https://docs.google.com/spreadsheets/d/175yCBrAaa_8-uifTfnsYneI5FoxEz4RvKj7qW_b4eY8/edit?ts=56a109b4#gid=0
