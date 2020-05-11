@@ -15,8 +15,7 @@ https://docs.google.com/document/d/1m72WasVt_g0SeZnViMQc-fESaOOFw27KFZ5kGOpO8kM/
 
 * **Trial-Demo Portal Login**
 http://plataforma.rockcontent.com/
-login: customerloremipsum@gmail.com
-passoword: a bruxa ressuscitou (outra antiga: dolorsitamet132) (antiga: customer123)
+login: customerloremipsum@gmail.com passoword: a bruxa ressuscitou (outra antiga: dolorsitamet132) (antiga: customer123)
 
 * **Rock Platform Demo Guide**
 https://docs.google.com/document/d/1OTbBXWj_4cH_vdn6qh-iBBYSL2X9dKs8unI1d4gcRqM/edit
