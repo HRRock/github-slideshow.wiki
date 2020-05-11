@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction](https://github.com/juarges/github-slideshow/wiki/Introduction)
 * Company
 * Administrative
 * Customer Service
