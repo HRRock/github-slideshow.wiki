@@ -85,7 +85,7 @@ https://docs.google.com/document/d/1FNVng4VAjxSU43DmcrJdFoootQWouqWq5VfSQM-OOOk/
 * **Getting to the DM - Partner (Matt) - Feb 2016**
 https://docs.google.com/document/d/1LbF-pBQ0ASQrRwSBUo-L4nQppPck-HWWNAzXzCxH76w/edit
 
-**4)CHAMPS LETTERS SAMPLES**
+**4) CHAMPS LETTERS SAMPLES**
 * **Babi Moreira - Feb 2016**
 https://docs.google.com/document/d/1Tvjq4yXXsXhci8tjuy0b9uOt899a9DZ7D9pg-QchfTI/edit         
    
@@ -108,5 +108,5 @@ https://docs.google.com/presentation/d/1UJJxUsJ4bfEeE30VvDI4C8pns74-zxD01hWr2jlG
 
 12-Month Contract Objection Handling
 
-* **How & When to Offer a Discount (Matt) - Feb 2016*
+* **How & When to Offer a Discount (Matt) - Feb 2016**
 https://docs.google.com/document/d/17vzvvv2ZSJJ1Alfr6DWzhSxc04fOpHnHQY_wkJs6ab4/edit
